@@ -1,5 +1,5 @@
 {
-  "revision": "a7738bf3ccc5",
+  "revision": "829d06388b0b",
   "files": {
     "flow/buho_animar.2b2aa3bd9db5.webp": {
       "bytes": 385944,
@@ -398,12 +398,12 @@
       "sha256": "23ab57914e75e0e6a0d93c0ce2113d60c5d258aeeb500786a066678d37ea7142"
     },
     "index.html": {
-      "bytes": 19803086,
-      "sha256": "dfaa739bc8547efcb392345aa1a75dfb6bd5de3e40df828dc70c266aeab720bf"
+      "bytes": 21612466,
+      "sha256": "44a13c0d53575a3457cc5bc6c259c02fa29eff2f745c3fdc017f2c246afbf7ad"
     },
     "ludchess-kids.html": {
-      "bytes": 19802927,
-      "sha256": "5e71f4995a4bde57f934df33fd6961003ff858cb505c155ee67c909bfa7552ed"
+      "bytes": 21612307,
+      "sha256": "b60964f22985079046b9dc31e7a63b3342304b3a3aa528b7fee78d0d7f0148a8"
     },
     "manifest.webmanifest": {
       "bytes": 463,
@@ -415,7 +415,7 @@
     },
     "sw.js": {
       "bytes": 19547,
-      "sha256": "004fb61b717ef6d3244172dbe078b6c096fa3d10e5e71480b2ea8ef7f15961bd"
+      "sha256": "571a229966b40dc3bf7d47b94da75acd20e3fc86c2934fe915e7b550bc94880d"
     }
   }
 }
