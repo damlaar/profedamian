@@ -4,72 +4,72 @@
     {
       "character": "conejo",
       "action": "animar",
-      "file": "p2/conejo_animar.13dd9e5d7d89.webp",
-      "sha256": "13dd9e5d7d89c9c8df523d54a89c9bc49ca686b7ce8ad5012809fcbe4562496f",
-      "bytes": 2170840
+      "file": "p2/conejo_animar.efbfb405c418.webp",
+      "sha256": "efbfb405c41895d000e2f716acae4aef33ad4248b96ff20a1894ef5a0b62a517",
+      "bytes": 2170594
     },
     {
       "character": "conejo",
       "action": "festejar",
-      "file": "p2/conejo_festejar.e3588a5f2b6a.webp",
-      "sha256": "e3588a5f2b6a6a443652a589e6580d25eed6bd768f9979242b5a705fe5359d39",
-      "bytes": 2310116
+      "file": "p2/conejo_festejar.388bde691150.webp",
+      "sha256": "388bde6911501e9b4114170814510ed797ba80aae24288de1b6f5a17a59604ad",
+      "bytes": 2308900
     },
     {
       "character": "conejo",
       "action": "hablar",
-      "file": "p2/conejo_hablar.382e7b89ca7d.webp",
-      "sha256": "382e7b89ca7d2c54f4fd42e91f813ab0b7678f19d85efd44097cae0773936364",
-      "bytes": 2298138
+      "file": "p2/conejo_hablar.6a0f153f6346.webp",
+      "sha256": "6a0f153f6346a4a6c73e40de90aa5511f570f0ddc5ffb4e1c687d6465c29b6b4",
+      "bytes": 2299324
     },
     {
       "character": "conejo",
       "action": "pensar",
-      "file": "p2/conejo_pensar.999566a9f7e9.webp",
-      "sha256": "999566a9f7e9ca1971ffe83172599c98c721b7a9561967cc52cdc4b472dfd1c2",
-      "bytes": 2161040
+      "file": "p2/conejo_pensar.47e34ae30a73.webp",
+      "sha256": "47e34ae30a739c521c77dea2ecf7d82279472f6b605602f97c9505b7b7e1d6f9",
+      "bytes": 2161054
     },
     {
       "character": "conejo",
       "action": "saludar",
-      "file": "p2/conejo_saludar.30c5c403a702.webp",
-      "sha256": "30c5c403a702a5d7badd265989929f866f645d5b3a355b7260f1d94141bc64d5",
-      "bytes": 2325764
+      "file": "p2/conejo_saludar.432206723684.webp",
+      "sha256": "4322067236845acf63dedd40fc64df7f28a8af7199971f710a7e089745376152",
+      "bytes": 2326046
     },
     {
       "character": "profe_damian",
       "action": "animar",
-      "file": "p2/profe_damian_animar.4cf714130edf.webp",
-      "sha256": "4cf714130edf8c5fc8e85ad1e0ac4f5e5859d32713bac576b2560057dce79f78",
-      "bytes": 1998134
+      "file": "p2/profe_damian_animar.4f73c3e6d193.webp",
+      "sha256": "4f73c3e6d1938d99100e7eaeadc3bf569a1b9ff3fbc14d027d708a01e9b362b9",
+      "bytes": 1998132
     },
     {
       "character": "profe_damian",
       "action": "festejar",
-      "file": "p2/profe_damian_festejar.0ef922efdc11.webp",
-      "sha256": "0ef922efdc112bd12c23e9c6e517ade86710c4d786594bbca3e1137e1b286e3d",
-      "bytes": 1575594
+      "file": "p2/profe_damian_festejar.70842d33b0e8.webp",
+      "sha256": "70842d33b0e8438cb8005904d95b68089dffc0735feb0a8aff359d48916765ac",
+      "bytes": 1575514
     },
     {
       "character": "profe_damian",
       "action": "hablar",
-      "file": "p2/profe_damian_hablar.b3011482f524.webp",
-      "sha256": "b3011482f524d9bd49a4f254546cfa6fbb26ea3845a50ef3994c5d1d4f1e7b15",
-      "bytes": 2056174
+      "file": "p2/profe_damian_hablar.b97c81f62afb.webp",
+      "sha256": "b97c81f62afb458a9e0152b4ca39bc7f7d096f8d5bd97a53a68da8183dbeeb33",
+      "bytes": 2057666
     },
     {
       "character": "profe_damian",
       "action": "pensar",
-      "file": "p2/profe_damian_pensar.fb68e8c3b425.webp",
-      "sha256": "fb68e8c3b425ba963318a7def0639142bc7fe9b50f5c043ad8562c6bff70fec4",
-      "bytes": 1848338
+      "file": "p2/profe_damian_pensar.adb5fdfd029f.webp",
+      "sha256": "adb5fdfd029f8d222395200e6c4149539a15eb176294cc19692149cdc7a26f7c",
+      "bytes": 1849916
     },
     {
       "character": "profe_damian",
       "action": "saludar",
-      "file": "p2/profe_damian_saludar.aab5895eda07.webp",
-      "sha256": "aab5895eda07fafd26f6a40f7acb63aa2f0655d909949cbd8545f6e82dc5faf9",
-      "bytes": 2225542
+      "file": "p2/profe_damian_saludar.56a279a1934e.webp",
+      "sha256": "56a279a1934e98bfcb189f2eda84204e79f80c9abfd1e277062f02950e5132f0",
+      "bytes": 2225544
     }
   ]
 }
