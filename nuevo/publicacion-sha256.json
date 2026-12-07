@@ -1,5 +1,5 @@
 {
-  "revision": "274755eb1160",
+  "revision": "7ec928e4b852",
   "files": {
     "icono-180.png": {
       "bytes": 969,
@@ -15,63 +15,63 @@
     },
     "index.html": {
       "bytes": 19903320,
-      "sha256": "00ddc84d277c6fd9e97bc6a0ea55263a961eb323ea54a86fcf7bf87a45a2880a"
+      "sha256": "711ada628a69823232b20f747d1804fb2a20e0688e73074552bcf36b3b9f65f3"
     },
     "ludchess-kids.html": {
       "bytes": 19903161,
-      "sha256": "b3c6906ac2d4939ac212ec3acd07027f9f1852d6e29af438cdc87270c4ba3c03"
+      "sha256": "715dabb8473c2088dbe981bc2a8facb18bb30b436cfcea398e625a7ec9c3c76d"
     },
     "manifest.webmanifest": {
       "bytes": 463,
       "sha256": "89a4be90c8d333b6339ca31c60969d524015bf0176e90383911e6f3f38304b70"
     },
-    "p2/conejo_animar.ff25f16c21fb.webp": {
-      "bytes": 2229278,
-      "sha256": "ff25f16c21fb79c0d30e5e90d7bb248575e131348fa478a6b275b9d851dd9ee4"
+    "p2/conejo_animar.52eb32dc95d9.webp": {
+      "bytes": 2225420,
+      "sha256": "52eb32dc95d99022d85cfae93b854daf3ded3789bbf1971422838efb087e3429"
     },
-    "p2/conejo_festejar.3cbc69a66085.webp": {
-      "bytes": 2356078,
-      "sha256": "3cbc69a66085c8871c90b5eb5f1241b0fbc0ac21ce7faf365f2aa2376a4481f9"
+    "p2/conejo_festejar.f2772aad651e.webp": {
+      "bytes": 2349770,
+      "sha256": "f2772aad651ee0e3ba10296c370034cb1f506fa0599c0390e0c3064f1cb6a070"
     },
-    "p2/conejo_hablar.e16a00cc6537.webp": {
-      "bytes": 2358694,
-      "sha256": "e16a00cc65371fe97cda7538f399b30797b61db4114e055c40e1308b13066a16"
+    "p2/conejo_hablar.779925797202.webp": {
+      "bytes": 2355866,
+      "sha256": "779925797202cdc7f67502e235bad43e3086b52e625b4db22e69f6c29559c728"
     },
-    "p2/conejo_pensar.b3932dad2958.webp": {
-      "bytes": 2203764,
-      "sha256": "b3932dad295853ebaec644689b4ae4bcf6591e38e8e3bda86038f1da8efde38c"
+    "p2/conejo_pensar.0ad01bfc2f26.webp": {
+      "bytes": 2200184,
+      "sha256": "0ad01bfc2f26358c6792d5ba234f5a0d11715c1dd7c0bf543ce9fd2294213de4"
     },
-    "p2/conejo_saludar.7203f137d1b2.webp": {
-      "bytes": 2364804,
-      "sha256": "7203f137d1b2abbe94a0d156c8f998b0fe0023018815ca208d506f78d43df078"
+    "p2/conejo_saludar.2b959c39fee6.webp": {
+      "bytes": 2360776,
+      "sha256": "2b959c39fee6c349ffba838a9dd0977db390531c889949ab5cdc8af36d18b2a3"
     },
-    "p2/profe_damian_animar.cb15476b8b29.webp": {
-      "bytes": 2046642,
-      "sha256": "cb15476b8b29be0e8aff603c9ed13e989bcdc82929533b6b27cdfc7712007f5a"
+    "p2/profe_damian_animar.a17bda850f2c.webp": {
+      "bytes": 2043340,
+      "sha256": "a17bda850f2c51d70299f49b1f9d161ecf7813d8498122f4b3dba99a803c9308"
     },
-    "p2/profe_damian_festejar.9c7825c86570.webp": {
-      "bytes": 1638688,
-      "sha256": "9c7825c865703884612f11b83aaee97d2dac08d1145131f603e41f5e9ebc33fd"
+    "p2/profe_damian_festejar.155159ba749d.webp": {
+      "bytes": 1634314,
+      "sha256": "155159ba749d39405fd91113a259e6d2ef1ae8365e6d1345eb3368e6d1fbd5ea"
     },
-    "p2/profe_damian_hablar.49238efc40ac.webp": {
-      "bytes": 2116852,
-      "sha256": "49238efc40ac448f2b8c2c786c9e31e437c9dcb9671c4ace6dd3bb55a0727dd7"
+    "p2/profe_damian_hablar.de62dbb244f6.webp": {
+      "bytes": 2118062,
+      "sha256": "de62dbb244f6338fb39f3722ccf7afd6b1848c2510803032f2f557e68711dd6f"
     },
-    "p2/profe_damian_pensar.a2a153c840af.webp": {
-      "bytes": 1887290,
-      "sha256": "a2a153c840afcf6b5a23c060b1e5662a956a9f88b423ea9ee18f9056daf41264"
+    "p2/profe_damian_pensar.7490187d2dae.webp": {
+      "bytes": 1879344,
+      "sha256": "7490187d2daea9302bc1299ee80ba4fee0339e7f646847944f7210f2807ec941"
     },
-    "p2/profe_damian_saludar.3ced3f69784c.webp": {
-      "bytes": 2282064,
-      "sha256": "3ced3f69784cf863c6690f6e51502f1f7f639af6b3fb955662dcf2a008d05e51"
+    "p2/profe_damian_saludar.7195e3caa2c1.webp": {
+      "bytes": 2278046,
+      "sha256": "7195e3caa2c16538f46b8be17a38216cb304c0bb8959bb28c04c88a0c10b43f5"
     },
     "recursos.json": {
       "bytes": 2382,
-      "sha256": "ab4280b82cb85288904124a41eac218bf01bfee245dbffb12f8adac7494bfc69"
+      "sha256": "65b2e65decebae230732b32e042c441ac1b0534f0c5bf485918083366f0b1362"
     },
     "sw.js": {
       "bytes": 3790,
-      "sha256": "aa5f91678293c4f40ec8ee38a9b3f8064ca36ad3647cd00e992895220c010af7"
+      "sha256": "c93eb528b4c32665dca9c53bc3e7ee375cc3767a925487d940e30ad16b543ee8"
     }
   }
 }
